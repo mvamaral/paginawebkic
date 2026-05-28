@@ -6,6 +6,9 @@ Fontes - Minor Third - 1.200 - Em PX
 Espaçamentos - Major Third - 1.250 - Em PX
 2.1 - 2.7 - 3.3 - 4.2 - 5.2 - 6.5 - 8.2 - 10.2 - 12.8 - 16 - 20 - 25 - 31.2 - 39 - 48.8 - 61 - 76.3 - 95.4 - 119.2
 */
+.none {
+  display: none;
+}
 
 * {
   margin: 0;
@@ -114,8 +117,8 @@ header {
   flex-flow: column;
   align-items: center;
   position: sticky;
-  z-index: 999;
-  background-color: #404040;
+  z-index: 99;
+  background-image: linear-gradient(1deg, #000000, #1b2248);
   color: #f4f5f7;
   gap: 2.1rem;
   padding: 1.28rem 2.1rem;
@@ -131,19 +134,26 @@ img {
 
 /* Menu Principal */
 ul {
+  text-transform: uppercase;
   display: flex;
   gap: 2.1rem;
   list-style: none;
+  font-weight: 600;
+  font-size-adjust: 0.5;
+}
+
+li {
+  transition: all ease-in 300ms;
 }
 
 li a {
   color: #f4f5f7;
-  font-weight: 500;
+  /* font-weight: 500; */
   /* deixando a aparência mais leve */
   opacity: 0.85;
-  transition:
+  /* transition:
     opacity 0.2s ease,
-    text-decoration 0.2s ease;
+    text-decoration 0.2s ease; */
 }
 
 li a:hover {
@@ -300,7 +310,7 @@ footer {
   display: flex;
   flex-flow: column;
   align-items: center;
-  background-color: #404040;
+  background-image: linear-gradient(1deg, #000000, #1b2248);
   color: #f4f5f7;
 }
 

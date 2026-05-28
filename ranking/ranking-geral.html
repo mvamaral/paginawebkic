@@ -1,0 +1,257 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ranking por Categoria</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial;
+        background: #0f172a;
+        text-align: center;
+        color: white;
+        margin: 0;
+        padding: 20px;
+      }
+
+      h1 {
+        margin-bottom: 10px;
+      }
+
+      .filtros {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+      }
+
+      input,
+      select {
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 6px;
+        border: none;
+      }
+
+      input {
+        width: 220px;
+      }
+
+      .categoria {
+        max-width: 900px;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 10px;
+        background: #1e293b;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        padding: 10px;
+        border-bottom: 1px solid #334155;
+      }
+
+      th {
+        background: #334155;
+      }
+
+      tr:hover {
+        background: #273549;
+      }
+
+      @media (max-width: 768px) {
+        .categoria {
+          padding: 10px;
+        }
+
+        table {
+          font-size: 14px;
+        }
+
+        th,
+        td {
+          padding: 8px;
+        }
+      }
+
+      @media (max-width: 500px) {
+        table thead {
+          display: none;
+        }
+
+        table,
+        tbody,
+        tr,
+        td {
+          display: block;
+          width: 100%;
+        }
+
+        tr {
+          margin-bottom: 15px;
+          background: #1e293b;
+          border-radius: 8px;
+          padding: 10px;
+        }
+
+        td {
+          text-align: left;
+          padding: 5px 0;
+          border: none;
+        }
+
+        td:before {
+          font-weight: bold;
+          display: inline-block;
+          width: 120px;
+        }
+
+        td:nth-child(1):before {
+          content: "Posição: ";
+        }
+        td:nth-child(2):before {
+          content: "Atleta: ";
+        }
+        td:nth-child(3):before {
+          content: "Equipe: ";
+        }
+        td:nth-child(4):before {
+          content: "🥇 Ouro: ";
+        }
+        td:nth-child(5):before {
+          content: "🥈 Prata: ";
+        }
+        td:nth-child(6):before {
+          content: "🥉 Bronze: ";
+        }
+        td:nth-child(7):before {
+          content: "Pontos: ";
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Ranking Geral</h1>
+
+    <div class="filtros">
+      <input type="text" id="buscaAtleta" placeholder="Buscar atleta..." />
+
+      <select id="filtroCategoria">
+        <option value="todas">Todas as categorias</option>
+      </select>
+    </div>
+
+    <div id="ranking"></div>
+
+    <script>
+      let dadosRanking = {};
+
+      fetch("ranking_por_categoria.json")
+        .then((res) => res.json())
+        .then((data) => {
+          dadosRanking = data;
+
+          const select = document.getElementById("filtroCategoria");
+
+          for (let categoria in data) {
+            let option = document.createElement("option");
+            option.value = categoria;
+            option.textContent = categoria;
+
+            select.appendChild(option);
+          }
+
+          renderRanking();
+        });
+
+      document
+        .getElementById("filtroCategoria")
+        .addEventListener("change", renderRanking);
+
+      document
+        .getElementById("buscaAtleta")
+        .addEventListener("input", renderRanking);
+
+      function renderRanking() {
+        const categoriaSelecionada =
+          document.getElementById("filtroCategoria").value;
+        const busca = document
+          .getElementById("buscaAtleta")
+          .value.toLowerCase();
+
+        const container = document.getElementById("ranking");
+
+        container.innerHTML = "";
+
+        for (let categoria in dadosRanking) {
+          if (
+            categoriaSelecionada !== "todas" &&
+            categoria !== categoriaSelecionada
+          ) {
+            continue;
+          }
+
+          let atletasFiltrados = dadosRanking[categoria].filter((atleta) =>
+            atleta["NOME ATLETA"].toLowerCase().includes(busca),
+          );
+
+          if (atletasFiltrados.length === 0) {
+            continue;
+          }
+
+          let html = `
+<div class="categoria">
+<h2>${categoria}</h2>
+
+<table>
+<thead>
+<tr>
+<th>Posição</th>
+<th>Atleta</th>
+<th>Equipe</th>
+<th>🥇</th>
+<th>🥈</th>
+<th>🥉</th>
+<th>Pontos</th>
+</tr>
+</thead>
+<tbody>
+`;
+
+          atletasFiltrados.forEach((atleta) => {
+            html += `
+<tr>
+<td>${atleta.POSICAO}</td>
+<td>${atleta["NOME ATLETA"]}</td>
+<td>${atleta["EQUIPE"]}</td>
+<td>${atleta["QTD OURO"]}</td>
+<td>${atleta["QTD PRATA"]}</td>
+<td>${atleta["QTD BRONZE"]}</td>
+<td>${atleta["PONTOS"]}</td>
+</tr>
+`;
+          });
+
+          html += `
+</tbody>
+</table>
+</div>
+`;
+
+          container.innerHTML += html;
+        }
+      }
+    </script>
+  </body>
+</html>
