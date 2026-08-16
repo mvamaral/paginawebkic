@@ -159,7 +159,7 @@ li a {
 li a:hover {
   /* fica mais forte no hover */
   /* opacity: 1; */
-  text-decoration: underline;
+  /* text-decoration: underline; */
   color: #ff2f01;
 }
 
