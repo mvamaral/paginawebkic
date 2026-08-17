@@ -7,7 +7,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -17,7 +17,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         }
     ],
@@ -29,7 +29,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -41,7 +41,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -51,7 +51,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -63,7 +63,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -73,7 +73,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -83,7 +83,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         },
         {
@@ -93,11 +93,21 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 4
         }
     ],
     "FEMININO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "HELLEN NARDI DE LARA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
             "NOME ATLETA": "PRISCILA DO NASCIMENTO LOURENCO",
@@ -105,8 +115,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "NATALIA GRAVE DA SILVA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
@@ -115,8 +135,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
         }
     ],
     "FEMININO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG": [
@@ -127,7 +147,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -137,7 +157,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -147,7 +167,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         },
         {
@@ -157,7 +177,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 4
         },
         {
@@ -167,7 +187,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 5
         },
         {
@@ -177,7 +197,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 6
         }
     ],
@@ -189,7 +209,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -198,10 +218,10 @@
             "CATEGORIA RANKING": "FEMININO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
             "NOME ATLETA": "KEILA EMANU DE CAMPOS CORREIA",
             "EQUIPE": "SCREMIN THAI",
-            "QTD OURO": 1,
+            "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 24,
             "POSICAO": 1
         },
         {
@@ -211,8 +231,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
+            "NOME ATLETA": "MINAYA ELLEN CHIMANSKI MATIEVICZ",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         }
     ],
     "FEMININO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 56KG": [
@@ -223,7 +253,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -233,7 +263,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -245,7 +275,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -257,7 +287,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -267,7 +297,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -277,7 +307,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         }
     ],
@@ -289,7 +319,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -301,8 +331,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 70KG",
+            "NOME ATLETA": "MARILIA FERNANDES HIGA",
+            "EQUIPE": "TEAM ZILLA",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 70KG",
@@ -311,8 +351,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
         }
     ],
     "FEMININO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 55KG": [
@@ -323,7 +363,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -335,7 +375,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -347,11 +387,21 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
     "FEMININO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "NATALIA GRAVE DA SILVA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
             "NOME ATLETA": "PRISCILA DO NASCIMENTO LOURENCO",
@@ -359,8 +409,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "STELLA OLIVEIRA DE VARGAS",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         }
     ],
     "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG": [
@@ -371,8 +431,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
+            "NOME ATLETA": "GABRIELA DA SILVA MAGALHAES",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
@@ -381,8 +451,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 2
+            "PONTOS": 12,
+            "POSICAO": 3
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
+            "NOME ATLETA": "ANA PAULA CELLA PALMIERE",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
@@ -391,8 +471,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 3
+            "PONTOS": 6,
+            "POSICAO": 5
         },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
@@ -401,8 +481,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 4
+            "PONTOS": 6,
+            "POSICAO": 6
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
+            "NOME ATLETA": "JESSICA DA COSTA SERRA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 7
         },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
@@ -411,8 +501,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 5
+            "PONTOS": 3,
+            "POSICAO": 8
         },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
@@ -421,8 +511,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 6
+            "PONTOS": 3,
+            "POSICAO": 9
         }
     ],
     "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG": [
@@ -430,10 +520,10 @@
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
             "NOME ATLETA": "KEILA EMANU DE CAMPOS CORREIA",
             "EQUIPE": "SCREMIN THAI",
-            "QTD OURO": 1,
+            "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 24,
             "POSICAO": 1
         },
         {
@@ -443,7 +533,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -453,7 +543,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -465,7 +555,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -475,11 +565,21 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
     "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "NATIELLE LOPES DA COSTA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 2,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 24,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
             "NOME ATLETA": "MARIA VITORIA ELES",
@@ -487,17 +587,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
-        },
-        {
-            "CATEGORIA RANKING": "FEMININO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
-            "NOME ATLETA": "NATIELLE LOPES DA COSTA",
-            "EQUIPE": "N1 TEAM BRASIL",
-            "QTD OURO": 1,
-            "QTD PRATA": 0,
-            "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -507,7 +597,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         },
         {
@@ -517,7 +607,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 4
         },
         {
@@ -527,7 +617,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 5
         },
         {
@@ -537,7 +627,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 6
         }
     ],
@@ -549,7 +639,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -559,7 +649,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -569,7 +659,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         }
     ],
@@ -581,7 +671,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -591,7 +681,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -603,7 +693,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -615,7 +705,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -625,11 +715,21 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
     "FEMININO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 45KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 45KG",
+            "NOME ATLETA": "ANA VITORIA SCHUH SASSI",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "FEMININO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 45KG",
             "NOME ATLETA": "YASMIN VITORIA DE OLIVEIRA LIMA",
@@ -637,8 +737,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "FEMININO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 45KG",
@@ -647,8 +747,20 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
+        }
+    ],
+    "FEMININO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 35KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 35KG",
+            "NOME ATLETA": "HELENA GRANDO WATANABE",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
         }
     ],
     "FEMININO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 40KG": [
@@ -659,7 +771,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -669,7 +781,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -681,7 +793,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -693,7 +805,39 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 40KG",
+            "NOME ATLETA": "VALENTINA BARCELLOS KONRATH",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 40KG",
+            "NOME ATLETA": "SOFIA TRENTIN BORSATTO",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
+        }
+    ],
+    "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 65KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 65KG",
+            "NOME ATLETA": "ANA JULIA DE LIMA SILVANO",
+            "EQUIPE": "BULL FIGT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -705,7 +849,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -715,11 +859,21 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
     "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
+            "NOME ATLETA": "CAROLINE GUERRA",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
             "NOME ATLETA": "SOPHIA RUIZ ROUDELINQ DA SILVA",
@@ -727,8 +881,40 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
+            "NOME ATLETA": "SOPHIE HANAE MORI",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
+        }
+    ],
+    "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 60KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "KEMILLY VITORIA CEZARIO LOPES",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "JHULIA BEATRIZ FELETTE ZAMORO",
+            "EQUIPE": "EQUIPE N1",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 2
         }
     ],
     "FEMININO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 65KG": [
@@ -739,8 +925,30 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        }
+    ],
+    "FEMININO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 65KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 65KG",
+            "NOME ATLETA": "PAOLA EMANUELE DE LIMA SILVANO",
+            "EQUIPE": "BULL FIGT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 65KG",
+            "NOME ATLETA": "MARIA LUIZA JUNG FOCHEZATTO",
+            "EQUIPE": "CT DO COSTELA",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 2
         }
     ],
     "FEMININO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 50KG": [
@@ -751,7 +959,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -763,7 +971,19 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
+            "POSICAO": 1
+        }
+    ],
+    "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 70KG",
+            "NOME ATLETA": "ALLYCIA BATISTA JESUS",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -775,7 +995,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -785,7 +1005,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -795,21 +1015,11 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         }
     ],
     "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG": [
-        {
-            "CATEGORIA RANKING": "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
-            "NOME ATLETA": "NICOLLY NARDIN",
-            "EQUIPE": "GERACAO FIGHT BRASIL",
-            "QTD OURO": 0,
-            "QTD PRATA": 2,
-            "QTD BRONZE": 0,
-            "PONTOS": 4,
-            "POSICAO": 1
-        },
         {
             "CATEGORIA RANKING": "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
             "NOME ATLETA": "FRANCYNY CLARA GIL-BRAZ COSTA",
@@ -817,8 +1027,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 2
+            "PONTOS": 12,
+            "POSICAO": 1
         },
         {
             "CATEGORIA RANKING": "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
@@ -827,7 +1037,17 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
+            "NOME ATLETA": "NICOLLY NARDIN",
+            "EQUIPE": "GERACAO FIGHT BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 2,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
             "POSICAO": 3
         },
         {
@@ -837,7 +1057,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 4
         }
     ],
@@ -849,7 +1069,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -859,7 +1079,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -869,8 +1089,20 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
+        }
+    ],
+    "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG": [
+        {
+            "CATEGORIA RANKING": "FEMININO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "KEMILY KIARA ANDRADE SILVA",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
         }
     ],
     "FEMININO/SUB 17 - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 56KG": [
@@ -881,7 +1113,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -891,7 +1123,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -903,11 +1135,21 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 90KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 90KG",
+            "NOME ATLETA": "DIEGO SCHUENK DE ANDRADE",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 18,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 90KG",
             "NOME ATLETA": "JORGE FERNANDO DA SILVA MARQUES",
@@ -915,8 +1157,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 4,
-            "POSICAO": 1
+            "PONTOS": 15,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 90KG",
@@ -925,8 +1167,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 2
+            "PONTOS": 12,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 90KG",
@@ -935,17 +1177,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 3
-        },
-        {
-            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 90KG",
-            "NOME ATLETA": "DIEGO SCHUENK DE ANDRADE",
-            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
-            "QTD OURO": 0,
-            "QTD PRATA": 1,
-            "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 4
         }
     ],
@@ -957,7 +1189,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -967,7 +1199,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -979,7 +1211,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -989,7 +1221,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -999,7 +1231,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1011,7 +1243,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1021,7 +1253,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1031,7 +1263,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1043,7 +1275,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1053,7 +1285,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1063,7 +1295,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1075,7 +1307,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1085,7 +1317,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1095,7 +1327,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1107,7 +1339,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1117,7 +1349,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1127,11 +1359,21 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "LUIZ FELIPE LOPES FARIA DE ALMEIDA",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 15,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
             "NOME ATLETA": "LEANDRO ALVES DIAS",
@@ -1139,8 +1381,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
@@ -1149,17 +1391,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
-        },
-        {
-            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 70KG",
-            "NOME ATLETA": "LUIZ FELIPE LOPES FARIA DE ALMEIDA",
-            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
-            "QTD OURO": 0,
-            "QTD PRATA": 0,
-            "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 6,
             "POSICAO": 3
         }
     ],
@@ -1171,7 +1403,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1181,7 +1413,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1191,7 +1423,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1203,8 +1435,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 80KG",
+            "NOME ATLETA": "ISRAEL GONCALVES PEREIRA",
+            "EQUIPE": "SCREMIN THAI",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 80KG",
+            "NOME ATLETA": "GABRIEL XAVIER DA SILVA NETO",
+            "EQUIPE": "MY KING IS IMMORTAL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 80KG",
@@ -1213,8 +1465,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 81KG": [
@@ -1225,7 +1477,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1235,7 +1487,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1245,7 +1497,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1257,7 +1509,7 @@
             "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 6,
+            "PONTOS": 24,
             "POSICAO": 1
         },
         {
@@ -1267,7 +1519,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1277,7 +1529,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         },
         {
@@ -1287,7 +1539,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 4
         }
     ],
@@ -1299,7 +1551,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1309,7 +1561,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -1319,7 +1571,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 3
         },
         {
@@ -1329,7 +1581,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 4
         },
         {
@@ -1339,7 +1591,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 5
         }
     ],
@@ -1348,10 +1600,10 @@
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
             "NOME ATLETA": "CASSIANO KUHN SAUTCHUK",
             "EQUIPE": "SCREMIN THAI",
-            "QTD OURO": 1,
+            "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 24,
             "POSICAO": 1
         }
     ],
@@ -1363,7 +1615,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1373,7 +1625,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -1385,7 +1637,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 4,
+            "PONTOS": 15,
             "POSICAO": 1
         },
         {
@@ -1395,8 +1647,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "GUSTAVO GIULIANO GARAY DA SILVA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -1405,8 +1667,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 3
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -1415,8 +1677,28 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 4
+            "PONTOS": 6,
+            "POSICAO": 5
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "HELIO SAVALA GONCALES",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 6
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "NICOLAS VOGEL BRONDANI",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 7
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -1425,8 +1707,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 5
+            "PONTOS": 3,
+            "POSICAO": 8
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 63,5KG": [
@@ -1437,7 +1719,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1447,7 +1729,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1457,7 +1739,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1469,8 +1751,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "VITOR PEDROZO DO NASCIMENTO SOUZA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "JOSE FERREIRA DE BRITO JUNIOR",
+            "EQUIPE": "TEAM ZILLA",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
@@ -1479,8 +1781,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "ALYSSON VINICIUS DE OLIVEIRA LOPES",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 5
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
@@ -1489,8 +1801,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 6
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 67KG": [
@@ -1501,7 +1813,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1511,7 +1823,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1521,7 +1833,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1533,8 +1845,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "REGIS PATRICK MOREIRA",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "EWERTON BERTINI",
+            "EQUIPE": "MY KING IS IMMORTAL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
@@ -1543,8 +1875,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
@@ -1553,8 +1885,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 5
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 71KG": [
@@ -1565,7 +1897,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1575,19 +1907,19 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 75KG": [
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 75KG",
-            "NOME ATLETA": "JOAO GABRIEL TRAJANO FRANCISCO",
-            "EQUIPE": "LEGACY FIGHT",
-            "QTD OURO": 0,
-            "QTD PRATA": 2,
+            "NOME ATLETA": "EDUARDO BEECK HARROTT",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 4,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1597,7 +1929,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
         },
         {
@@ -1607,8 +1939,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 3
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 75KG",
+            "NOME ATLETA": "JOAO GABRIEL TRAJANO FRANCISCO",
+            "EQUIPE": "LEGACY FIGHT",
+            "QTD OURO": 0,
+            "QTD PRATA": 2,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 4
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 75KG",
+            "NOME ATLETA": "KAWAY RHUAN DA SILVA SIMIONI",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 5
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 75KG",
@@ -1617,8 +1969,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 4
+            "PONTOS": 3,
+            "POSICAO": 6
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 75KG",
@@ -1627,11 +1979,21 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 5
+            "PONTOS": 3,
+            "POSICAO": 7
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
+            "NOME ATLETA": "VICTOR EMMANUEL DE SOUZA DIAZ",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
             "NOME ATLETA": "WEVERTON CARLOS",
@@ -1639,8 +2001,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
@@ -1649,8 +2011,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
+            "NOME ATLETA": "RIQUELMY DE OLIVEIRA FONTIN",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
@@ -1659,8 +2031,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 5
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 81KG": [
@@ -1671,7 +2043,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1681,7 +2053,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1691,7 +2063,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1703,7 +2075,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1713,8 +2085,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
+            "NOME ATLETA": "THIAGO VICENTE MATIEVICZ",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
@@ -1723,8 +2105,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 3
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
@@ -1733,8 +2115,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 4
+            "PONTOS": 6,
+            "POSICAO": 5
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
+            "NOME ATLETA": "THEYLOR RICARDO DE OLIVEIRA CAVALCANTE",
+            "EQUIPE": "CT DO COSTELA",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 6
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
@@ -1743,8 +2135,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 5
+            "PONTOS": 3,
+            "POSICAO": 7
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
+            "NOME ATLETA": "KAWYLY HENRIQUE DA SILVA SANTOS",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 8
         }
     ],
     "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG": [
@@ -1755,8 +2157,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG",
+            "NOME ATLETA": "MARCELO AUGUSTO DE OLIVEIRA",
+            "EQUIPE": "TEAM ZILLA",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG",
@@ -1765,8 +2177,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 2
+            "PONTOS": 12,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG",
@@ -1775,8 +2187,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 3
+            "PONTOS": 6,
+            "POSICAO": 4
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG",
+            "NOME ATLETA": "CLAUDIO ROBERTO DALLE LASTE ANDREOLLI",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 5
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG",
@@ -1785,8 +2207,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 4
+            "PONTOS": 6,
+            "POSICAO": 6
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG",
+            "NOME ATLETA": "CHRYSTIAN CHAVONI",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 7
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 90KG",
@@ -1795,8 +2227,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 5
+            "PONTOS": 3,
+            "POSICAO": 8
         }
     ],
     "MASCULINO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ACIMA 85KG": [
@@ -1807,7 +2239,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -1819,7 +2251,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1829,7 +2261,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -1841,7 +2273,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -1853,7 +2285,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1863,7 +2295,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1873,7 +2305,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1885,7 +2317,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1895,7 +2327,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -1904,10 +2336,10 @@
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 75KG",
             "NOME ATLETA": "GABRIEL MICHAEL PAULINO",
             "EQUIPE": "SCREMIN THAI",
-            "QTD OURO": 1,
+            "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 24,
             "POSICAO": 1
         },
         {
@@ -1917,7 +2349,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -1927,7 +2359,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -1939,7 +2371,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -1951,7 +2383,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1961,7 +2393,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -1973,7 +2405,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -1983,7 +2415,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -1992,10 +2424,10 @@
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
             "NOME ATLETA": "CASSIANO KUHN SAUTCHUK",
             "EQUIPE": "SCREMIN THAI",
-            "QTD OURO": 1,
+            "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 24,
             "POSICAO": 1
         },
         {
@@ -2005,8 +2437,28 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
+            "NOME ATLETA": "LAURO RAFAEL BLODOFF DOS SANTOS",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
+            "NOME ATLETA": "LUCAS FERNANDES LOPES",
+            "EQUIPE": "EQUIPE N1",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 4
         }
     ],
     "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 57KG": [
@@ -2017,7 +2469,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -2029,8 +2481,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "GUILHERME DUARTE DE BARROS",
+            "EQUIPE": "N1 BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "EDUAR VINICIUS COUTINHO DE JESUS",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -2039,8 +2511,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
         }
     ],
     "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 63KG": [
@@ -2051,7 +2523,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2061,7 +2533,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2071,7 +2543,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2083,7 +2555,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2093,7 +2565,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2103,7 +2575,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2115,7 +2587,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2125,7 +2597,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2135,7 +2607,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2147,8 +2619,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "HENRIQUE GIACOMIN NETO",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
@@ -2157,8 +2639,28 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "VINICIUS RODRIGUES UBINSKI",
+            "EQUIPE": "EQUIPE N1 TOLEDO",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 4
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "LUCAS GABRIEL SOARES DA SILVA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 5
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
@@ -2167,8 +2669,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 6
         }
     ],
     "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 74KG": [
@@ -2179,7 +2681,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2189,7 +2691,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2199,7 +2701,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2211,7 +2713,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2221,7 +2723,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2231,7 +2733,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2243,7 +2745,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2253,7 +2755,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2263,7 +2765,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2275,8 +2777,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
+            "NOME ATLETA": "WELLINGTON MARCOS DA SILVA",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
+            "NOME ATLETA": "IGOR BINELLI PAZ",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
@@ -2285,8 +2807,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 80KG",
@@ -2295,8 +2817,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 5
         }
     ],
     "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 84KG": [
@@ -2307,7 +2829,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2317,7 +2839,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2327,7 +2849,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2339,8 +2861,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
+            "NOME ATLETA": "MURILO RODRIGUES PIMENTA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
@@ -2349,8 +2881,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
+            "NOME ATLETA": "JE LUAN MENDES DA SILVA",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
@@ -2359,8 +2901,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 5
         }
     ],
     "MASCULINO/ADULTO - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 89KG": [
@@ -2371,7 +2913,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2381,7 +2923,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2391,7 +2933,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2403,7 +2945,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -2415,7 +2957,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2425,7 +2967,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2435,7 +2977,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2447,7 +2989,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2457,7 +2999,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2467,7 +3009,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2479,7 +3021,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2489,7 +3031,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -2501,8 +3043,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 50KG",
+            "NOME ATLETA": "RHAVIER DOS SANTOS",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 50KG",
@@ -2511,8 +3063,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ACIMA 50KG",
@@ -2521,8 +3073,54 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 4
+        }
+    ],
+    "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 35KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 35KG",
+            "NOME ATLETA": "KEVYN TAYLON LOPES DE",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        }
+    ],
+    "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 40KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 40KG",
+            "NOME ATLETA": "MIGUEL ACKERMANN MALUF",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 40KG",
+            "NOME ATLETA": "LUCAS STROHER PIOVESAN",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 2
+        }
+    ],
+    "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 45KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/CADETE - TATAME (K1 LIGHT)/KICKBOXING/ATE 45KG",
+            "NOME ATLETA": "WILLIAN GUSTAVO SOARES DOS SANTOS",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
         }
     ],
     "MASCULINO/INFANTIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 47KG": [
@@ -2533,7 +3131,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2543,7 +3141,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -2555,7 +3153,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2565,7 +3163,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -2577,7 +3175,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -2589,7 +3187,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2599,7 +3197,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -2608,11 +3206,21 @@
             "CATEGORIA RANKING": "MASCULINO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 30KG",
             "NOME ATLETA": "CAIO HENRIQUE DE SOUZA DEPETRIZ RECALDES",
             "EQUIPE": "SCREMIN THAI",
-            "QTD OURO": 1,
+            "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 24,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 30KG",
+            "NOME ATLETA": "DAVI PIRES DE LIMA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 30KG",
@@ -2621,8 +3229,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
         }
     ],
     "MASCULINO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 40KG": [
@@ -2633,11 +3241,43 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
+    "MASCULINO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 45KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 45KG",
+            "NOME ATLETA": "RAFAEL OLIVEIRA SPESSATTO",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/INFANTIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 45KG",
+            "NOME ATLETA": "JOAO MIGUEL DA CUNHA BERNARDI",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 2
+        }
+    ],
     "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
+            "NOME ATLETA": "LEONARDO HAMAMURA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
             "NOME ATLETA": "PEDRO AMARO SAMISHIMA",
@@ -2645,8 +3285,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
+            "NOME ATLETA": "GUILHERME VARELI PILISSARI",
+            "EQUIPE": "N1 TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
@@ -2655,8 +3305,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 50KG",
@@ -2665,8 +3315,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 5
         }
     ],
     "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 55KG": [
@@ -2677,7 +3327,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2687,7 +3337,29 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
+            "POSICAO": 2
+        }
+    ],
+    "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 65KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "EDUARDO HENRIQUE BRITO AMARAL",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/INFANTO-JUVENIL - TATAME (K1 LIGHT)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "HEITOR KRACKEKER CEMBRANEL",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -2699,7 +3371,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -2711,7 +3383,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2721,7 +3393,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2731,7 +3403,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2743,8 +3415,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "NICOLAS GABRIEL DE SOUZA DEPETRIZ RECALDES",
+            "EQUIPE": "SCREMIN THAI",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "DANILO VINICIUS DE AVILA",
+            "EQUIPE": "SCREMIN THAI",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -2753,8 +3445,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -2763,8 +3455,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 5
         }
     ],
     "MASCULINO/JUVENIL - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG": [
@@ -2775,7 +3467,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2785,7 +3477,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -2797,7 +3489,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2807,7 +3499,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2817,7 +3509,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2829,7 +3521,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -2841,7 +3533,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2851,7 +3543,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2861,7 +3553,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2873,7 +3565,19 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
+            "POSICAO": 1
+        }
+    ],
+    "MASCULINO/JUVENIL - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 75KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) AVANC (ACIMA 5 LUTAS)/KICKBOXING/ATE 75KG",
+            "NOME ATLETA": "KAIO GABRIEL VEIT",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -2885,7 +3589,19 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
+            "POSICAO": 1
+        }
+    ],
+    "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 85KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 85KG",
+            "NOME ATLETA": "PEDRO HENRIQUE TRISTAO",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -2897,7 +3613,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2907,7 +3623,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2917,11 +3633,21 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
     "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG": [
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
+            "NOME ATLETA": "LUIS OTAVIO SCHREIBER DA SILVA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 1
+        },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
             "NOME ATLETA": "MATHEUS BARACAT SANTOS DA SILVA",
@@ -2929,8 +3655,8 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
-            "POSICAO": 1
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
@@ -2939,8 +3665,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 55KG",
@@ -2949,8 +3675,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 4
         }
     ],
     "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 57KG": [
@@ -2961,7 +3687,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -2971,7 +3697,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -2981,7 +3707,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -2990,11 +3716,21 @@
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
             "NOME ATLETA": "NICOLAS GABRIEL DE SOUZA DEPETRIZ RECALDES",
             "EQUIPE": "SCREMIN THAI",
-            "QTD OURO": 1,
+            "QTD OURO": 2,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 24,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "CRISTIANO RONALDO DE ALMEIDA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -3003,8 +3739,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
@@ -3013,8 +3749,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 4
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 60KG",
+            "NOME ATLETA": "MICAEL PEREIRA RIOS TROCHE",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 5
         }
     ],
     "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 63KG": [
@@ -3025,7 +3771,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3035,7 +3781,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -3045,7 +3791,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -3057,8 +3803,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
+            "NOME ATLETA": "GUILHERME LUIZ DE SOUZA",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 65KG",
@@ -3067,8 +3823,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
         }
     ],
     "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 69KG": [
@@ -3079,7 +3835,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3089,7 +3845,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -3099,7 +3855,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -3111,8 +3867,28 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "KAYO LOPES DE OLIVEIRA",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "EDUARDO ALMEIDA DE PADUA",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 1,
+            "QTD BRONZE": 0,
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
@@ -3121,8 +3897,18 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 4
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
+            "NOME ATLETA": "LUCAS EDUARDO",
+            "EQUIPE": "EXCLUSIVE FIGHT TEAM",
+            "QTD OURO": 0,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 1,
+            "PONTOS": 3,
+            "POSICAO": 5
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 70KG",
@@ -3131,8 +3917,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 6
         }
     ],
     "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 74KG": [
@@ -3143,7 +3929,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3153,7 +3939,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -3163,7 +3949,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -3175,7 +3961,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -3187,7 +3973,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3197,7 +3983,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -3209,8 +3995,18 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
+        },
+        {
+            "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
+            "NOME ATLETA": "RAFAEL IJAIR SUAREZ MARTINI",
+            "EQUIPE": "N1 TEAM BRASIL",
+            "QTD OURO": 1,
+            "QTD PRATA": 0,
+            "QTD BRONZE": 0,
+            "PONTOS": 12,
+            "POSICAO": 2
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
@@ -3219,8 +4015,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
-            "POSICAO": 2
+            "PONTOS": 6,
+            "POSICAO": 3
         },
         {
             "CATEGORIA RANKING": "MASCULINO/JUVENIL - TATAME (K1 LIGHT) INIC (ATE 4 LUTAS)/KICKBOXING/ATE 85KG",
@@ -3229,8 +4025,8 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
-            "POSICAO": 3
+            "PONTOS": 3,
+            "POSICAO": 4
         }
     ],
     "MASCULINO/MASTER - RINGUE (K1 RULES) INIC (ATE 4 LUTAS)/KICKBOXING/ACIMA 90KG": [
@@ -3241,7 +4037,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -3253,7 +4049,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -3265,7 +4061,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -3277,7 +4073,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3287,7 +4083,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -3297,7 +4093,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -3309,7 +4105,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -3321,7 +4117,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3331,7 +4127,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -3341,7 +4137,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ],
@@ -3353,7 +4149,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         }
     ],
@@ -3365,7 +4161,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3375,7 +4171,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -3387,7 +4183,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3397,7 +4193,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -3409,7 +4205,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3419,7 +4215,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         }
     ],
@@ -3431,7 +4227,7 @@
             "QTD OURO": 1,
             "QTD PRATA": 0,
             "QTD BRONZE": 0,
-            "PONTOS": 3,
+            "PONTOS": 12,
             "POSICAO": 1
         },
         {
@@ -3441,7 +4237,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 1,
             "QTD BRONZE": 0,
-            "PONTOS": 2,
+            "PONTOS": 6,
             "POSICAO": 2
         },
         {
@@ -3451,7 +4247,7 @@
             "QTD OURO": 0,
             "QTD PRATA": 0,
             "QTD BRONZE": 1,
-            "PONTOS": 1,
+            "PONTOS": 3,
             "POSICAO": 3
         }
     ]
